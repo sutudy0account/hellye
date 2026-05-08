@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Belajar Web - Project Lengkap</title>
+
+  <!-- ✅ CSS di head -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>🚀 Project Belajar Web</h1>
+
+    <div class="section">
+      <h2>📝 Daftar Hobi</h2>
+      <input type="text" id="hobiInput" placeholder="Masukkan hobi kamu..." />
+      <button onclick="tambahHobi()">Tambah</button>
+      <ul id="listHobi"></ul>
+    </div>
+
+    <div class="section">
+      <h2>🌐 Data User dari Internet</h2>
+      <input type="text" id="searchInput" placeholder="Cari user..." />
+      <p id="loading" style="display:none;">⏳ Loading...</p>
+      <p id="error" style="color:red;"></p>
+      <ul id="dataUser"></ul>
+    </div>
+
+  </div>
+
+  <!-- ✅ Script di bawah body -->
+  <script src="js/script.js"></script>
+
+</body>
+</html>
